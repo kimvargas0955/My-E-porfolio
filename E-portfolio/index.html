@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>  
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f5f0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff8400, #ffb84d);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 26px;
+        }
+
+        nav {
+            background-color: #ffe08c;
+            padding: 12px 0;
+            margin: 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #4b2e05;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #ff8400;
+        }
+
+        section {
+            display: none;
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        section.active {
+            display: block;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 12px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            font-size: 14px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        img[alt="picture of me"] {
+            max-width: 240px;
+            display: block;
+            margin: 20px auto;
+        }
+    </style>
+
+    <script>
+        function showSection(id) {
+            var sections = document.querySelectorAll("section");
+            sections.forEach(section => section.classList.remove("active"));
+            document.getElementById(id).classList.add("active");
+        }
+
+        window.onload = function() {
+            showSection('home');
+        }
+
+
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <h1>My E-Portfolio</h1>
+    </header>
+
+    <nav>
+        <a onclick="showSection('home')">Home</a>
+        <a onclick="showSection('about')">About Me</a>
+        <a onclick="showSection('education')">Education</a>
+        <a onclick="showSection('skills')">Skills</a>
+        <a onclick="showSection('certificates')">Certificates</a>
+        <a onclick="showSection('projects')">Projects</a>
+        <a onclick="showSection('reflection')">Reflection</a>
+        <a onclick="showSection('contact')">Contact</a>
+    </nav>    
+
+
+    <section id="home" class="active" style="
+        background: linear-gradient(135deg, #ffb36b, #ffe29f);
+        padding: 40px;
+        border-radius: 10px;
+        text-align: center;
+    ">
+        <h2 style="font-size: 32px; margin-bottom: 15px; color: #4b2e05;">Welcome!</h2>
+
+        <img src="pic.jpg" alt="picture of me" style="
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        ">
+
+        <p style="font-size: 18px; margin-top: 20px; color: #4b2e05; font-weight: bold;">
+            Hi! I'm Kim Jun Cabalida, an IT student passionate about technology and creativity.
+        </p>
+    </section>
+
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p style="font-size: 18px; line-height: 1.7;">
+            Hello! I am <strong>Kim Jun Cabalida</strong>, a motivated and enthusiastic Information Technology
+            student who is passionate about learning and exploring new things in the tech world. I enjoy
+            working on programming tasks, creating web designs, and discovering how systems work behind
+            the scenes.
+        </p>
+
+        <p style="font-size: 18px; line-height: 1.7;">
+            I am continuously developing my skills in areas such as web development, problem-solving,
+            and system analysis. My goal is to grow not only as a student, but also as a future IT
+            professional who can contribute meaningful solutions and innovative ideas.
+        </p>
+
+        <p style="font-size: 18px; line-height: 1.7;">
+            I believe that technology plays a big role in shaping our future, and I am excited to be part
+            of that journey. This portfolio showcases my learning progress, projects, and achievements
+            throughout my IT pathway.
+        </p>
+    </section>
+
+
+    <section id="education">
+        <h1 align="center">Education</h1><hr>
+        <ul>
+            <h2>Tertiary:</h2>
+            <li>Colegio de Montalban(Present)</li><br><br>
+            <h2>Secondary:</h2>
+            <li>Southville 8B National High School (2018-2022)</li>
+            <li>Southville 8B Senior High School (2022-2024)</li><br>
+            <h2>Primary</h2>
+            <li>Southville 8B Elementary School (2012-2018)</li>
+        </ul>
+    </section>
+
+
+    <section id="skills">
+        <h1 align="center">Skills</h1>
+        <hr>
+        <ul>
+            <h2>Technical Skills</h2>
+            <li>Programming (python,c++)</li>
+            <li>Web Development (html, css, javascript)</li><br>
+            <h2>Soft Skills</h2>
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Problem-Solving</li>
+            <li>Adaptability</li>
+            <li>Active listening</li>
+        </ul>
+
+    </section>
+
+
+    <section id="certificates">
+        <h2 align="center">Certificates</h2><br>
+
+        <h3>HTML Certificate</h3>
+        <img src="HTML.jpg" alt="HTML Certificate"><br><br>
+
+        <h3>CSS Certificate</h3>
+        <img src="CSS.jpg" alt="CSS Certificate"><br><br>
+
+        <h3>JavaScript Certificate</h3>
+        <img src="java.jpg" alt="JavaScript Certificate"><br><br>
+    </section>
+
+ 
+    <section id="projects">
+        <h1 align="center">Projects</h1><br>
+        <hr>
+        <h1>Personal Resume (Group Project)</h1>
+        <img src="resume website.jpg" alt="Personal Resume Project">
+        <h2><a href="https://casphercanda1-stack.github.io/resumes-web/Aspiring%20Web%20Developer.html">⇛ Visit Team Project</a></h2><br><br>
+
+        <hr>
+        <h1>Simple Calculator</h1>
+        <img src="calcu.png" alt="Simple Calculator Project"><br><br>
+        <h2><a href="https://casphercanda1-stack.github.io/SIMPLE-CALCU/">⇛ Simple Calculator</a></h2><br><br>
+
+        <hr>
+        <h1>Student Information Form</h1>
+        <img src="form.png" alt="Student Information Form Project"><br><br>
+        <h2><a href="https://casphercanda1-stack.github.io/VALIDATION5/">⇛ Student Information Form</a></h2>
+
+        <hr>
+        <h1>Simple Memory Game</h1>
+        <img src="game.jpg" alt="Simple Memory Game Project"><br><br>
+        <h2><a href="https://casphercanda1-stack.github.io/SIMPLE-MEMORY-GAMEES/">⇛ Simple Memory Game</a></h2>
+
+        <hr>
+        <h1>(Jquery) Quiz App</h1>
+        <img src="quiz.jpg" alt="Quiz App Project"><br><br>
+        <h2><a href="https://casphercanda1-stack.github.io/QUIZ-APP/">⇛  Quiz App</a></h2>
+
+        <hr>
+        <h1>(PHP) Simple Login</h1>
+        <img src="login.png" alt="Simple Login Project"><br><br>
+        <h2><a href="simple-login.infinityfree.me">⇛ Simple Login</a></h2>
+        
+    </section>
+
+
+    <section id="reflection">
+        <h1>Reflection</h1><hr>
+        <p>This course helped me understand the basics of web development and strengthened my interest in IT. I learned how HTML, CSS, and JavaScript work together, and I gained confidence in building simple websites. The activities challenged me to think critically and solve problems, and they showed me the importance of patience and practice in programming. Overall, this course motivated me to keep improving my skills and continue exploring the world of technology.</p>
+    </section>
+
+   
+    <section id="contact">
+        <h2>Contact</h2>
+        <p><strong>Email:</strong> kimvargascabalidagmail.com</p>
+        <p><strong>Phone:</strong> +63 9971320809</p>
+        <p><strong>Facebook:</strong> Kim Cabalida</p>
+        <p><strong>Instagram:</strong> Kimjnxx</p>
+        <hr>
+        <a href="https://www.facebook.com/kim.cabalida.58">Visit Facebook Profile </a>
+        |
+        <a href="https://www.instagram.com/kemjnxx?igsh=ZDFsNDJrNWFhanNm">Visit Instagram Profile</a>
+    </section>
+
+    <footer>
+        <p>© 2025 Cabalida, Kim Jun V. | My E-Portfolio</p>
+    </footer>
+
+</body>
+</html>
